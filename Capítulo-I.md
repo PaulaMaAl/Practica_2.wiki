@@ -1,4 +1,5 @@
 **La agilidad**
+
 La gestión ágil surgió como una fuerte réplica a la gestión de proyectos predictiva. Ambas son útiles, cada una en su propio campo. La gestión predictiva prioriza la planificación, el presupuesto y los plazos de entrega. Un proyecto triunfa si se completa a tiempo, sin salirse del presupuesto y cumpliendo con lo planeado. Pero, en sectores donde los cambios son veloces y constantes, esta visión tiene sus peros. Este concepto de éxito es bueno para entornos estables, donde los productos se hacen siguiendo procesos estrictos. 
 
 La gestión predictiva viene de la Revolución Industrial, de sectores como la construcción o la automoción. Por ejemplo, al construir una casa, es crucial que sea robusta y se ajuste a las necesidades de quienes la habitarán, y lo ideal es que se termine en el tiempo y con el presupuesto fijado. Sin embargo, hoy se crean y venden productos que pueden ser abstractos, como apps o películas. Estos productos se pueden probar mientras se desarrollan, haciendo ajustes según lo que funcione. Además, se empieza con una versión sencilla que va cambiando con el tiempo. El mercado puede cambiar, y algo crucial al inicio puede no serlo al final. Para competir, hay que adaptarse rápido a entornos inciertos, donde los requisitos varían y los clientes quieren productos que puedan usar y mejorar ya. 
@@ -19,12 +20,14 @@ En el desarrollo de productos actuales, como apps o películas, se permiten ajus
 Los principios de la gestión ágil resaltan la relevancia de complacer al cliente, aceptar los cambios y la entrega periódica de software operativo. Se impulsa el trabajo en equipo entre desarrolladores y clientes, además de la comunicación directa por encima de la documentación. La capacidad de adaptación supera el seguir un plan estricto. 
 
 **El manifiesto Ágil**
+
 El Manifiesto Ágil y sus 12 principios orientan esta práctica, poniendo énfasis en la cooperación y la entrega constante de valor. Scrum es una metodología ágil nacida del aprendizaje en empresas punteras y que ha crecido hasta incluir equipos autónomos y con autogestión. 
 
 El término "scrum" viene del rugby, donde los equipos colaboran para progresar. Inicialmente usado en manufactura, se ha extendido al sector del software, permitiendo así que los equipos se dirijan y produzcan resultados de forma frecuente e iterativa. Las prácticas ágiles siguen creciendo a medida que la comunidad profesional las perfecciona y ajusta a nuevos requisitos.
 Desde los ochenta, la mejora de proyectos ha visto un montón de enfoques y métodos, lo que a veces lía un poco. Aquí te damos una visión general de las bases de estas estructuras, mirando tres ideas y dos estilos de gestión: evolución, ejecución y saber; gestión que anticipa y gestión que se adapta. 
 
 **Desmontando la gestión de proyectos**
+
 Un proyecto puede crecer poco a poco o de golpe. Si crece de golpe, tienes una idea clara al principio y lo planeas todo antes de arrancar. Si crece poco a poco, la idea se va formando mientras avanzas, y puedes manejarlo de dos formas: ir dando partes del producto al cliente sin parar, o hacer mejoras al producto en periodos fijos, como se hace en scrum. 
 
 El trabajo puede ir paso a paso o todo a la vez. Si va paso a paso, haces una fase del proyecto después de otra, como en el modelo de cascada en la ingeniería de software. Si va todo a la vez, las fases se pisan unas a otras, y las revisas al mismo tiempo. 
@@ -35,6 +38,7 @@ La ingeniería secuencial, o gestión predictiva, busca que todo salga como se e
 También se proporciona un atabla que compara la ingeniería concurrente y la agilidad, de tal manera que mientras la primera usa recursos propios de la gestión ágil: solapamiento de fases de desarrollo, equipos multidisciplinares e iteraciones frecuentes de mejora y se centra en la calidad de los procesos, la segunda reduce o elimina tareas administrativo-burocráticas, resulta propia de las empresas del conocimiento y se centra en el conocimiento tácito de las personas, en la cultura y el talento.
 
 **Diferenciando prácticas de principios y valores**
+
 Al embarcarse en Scrum, una buena idea es echarle un ojo a la guía del Scrum Master y apegarse a las directrices del marco común. Piensa en este marco como un borrador, no como una camisa de fuerza. No te obsesiones solo con el proceso y las normas; mejor, apuesta por las habilidades del equipo para conseguir esa agilidad. Los procesos deben ser una ayuda para organizar el trabajo y promover que el equipo sepa gestionarse solo. Una vez que se avanza poco a poco, puedes ir ajustando el marco y las técnicas a lo que necesite el proyecto o el equipo. La primera sección detalla las técnicas de Scrum, y luego veremos cómo dejar atrás esas costumbres que, aunque sirven al principio, no ayudan a seguir adelante a largo plazo.
 
 
