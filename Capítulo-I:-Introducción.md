@@ -45,3 +45,52 @@ Al embarcarse en Scrum, una buena idea es echarle un ojo a la guía del Scrum Ma
 
 ## Glosario de términos
 
+Aquí se han incluido términos de interés o de necesidad para poder entender la información respecto a la introducción
+
+
+**Ingeniería**: Conjunto de conocimientos orientados a la invención y utilización de técnicas para el aprovechamiento de los recursos naturales o para la actividad industrial. (RAE)
+
+**Empresa**: Unidad de organización dedicada a actividades industriales, mercantiles o de prestación de servicios con fines lucrativos. (RAE)
+
+**Cultura**: Conjunto de conocimientos que permite a alguien desarrollar su juicio crítico. (RAE)
+
+**Gestión ágil**: Metodología de gestión de proyectos que prioriza la entrega rápida y frecuente de valor, la colaboración con los clientes y la adaptabilidad a los cambios.
+
+**Gestión predictiva**: Modelo de gestión de proyectos que enfatiza la planificación detallada, el cumplimiento de plazos y presupuestos, y la estabilidad de los requisitos.
+
+**Manifiesto Ágil**: Declaración de principios para el desarrollo de software ágil, que enfatiza la colaboración, la entrega continua y la adaptabilidad.
+
+**Scrum**: Marco de trabajo dentro de la gestión ágil basado en ciclos de desarrollo iterativos llamados sprints, con roles definidos como Scrum Master, Product Owner y equipo de desarrollo.
+
+**Sprint**: Ciclo de trabajo en Scrum, generalmente de dos a cuatro semanas, en el que se desarrolla un incremento del producto.
+
+**Scrum Master**: Facilitador del equipo Scrum que asegura el cumplimiento de los principios ágiles y la eliminación de impedimentos.
+
+**Product Owner**: Responsable de definir y priorizar las funcionalidades del producto para maximizar su valor.
+
+**Desarrollo incremental**: Estrategia de construcción de productos en la que se entregan versiones funcionales sucesivas con mejoras progresivas.
+
+**Modelo en cascada**: Enfoque tradicional de desarrollo de software basado en fases secuenciales, donde cada etapa debe completarse antes de pasar a la siguiente.
+
+**Ingeniería concurrente**: Modelo de desarrollo en el que las fases del proyecto se superponen para reducir tiempos y mejorar la colaboración.
+
+**Conocimiento explícito**: Saber documentado y formalizado, fácilmente transferible y enseñable.
+
+**Conocimiento tácito**: Saber adquirido a través de la experiencia, difícil de documentar y transmitir.
+
+**Equipos multidisciplinares**: Grupos de trabajo formados por profesionales de distintas especialidades que colaboran para lograr un objetivo común.
+
+**CMM (Capability Maturity Model)**: Modelo de madurez de procesos que evalúa la capacidad de una organización para desarrollar software de calidad mediante procesos estructurados.
+
+**Crisis del software**: Problema identificado en los años 60 debido a la creciente complejidad de los proyectos de software y la ineficiencia de las metodologías tradicionales.
+
+**Revolución Industrial**: Período histórico de transformaciones económicas y tecnológicas que influyó en los modelos de gestión industrial y predictiva.
+
+**Entregas frecuentes**: Práctica ágil que consiste en proporcionar versiones funcionales del producto en intervalos regulares para obtener retroalimentación temprana.
+
+**Marcos ágiles**: Conjuntos de metodologías y buenas prácticas que guían la gestión de proyectos flexibles y adaptables.
+
+**Empresas del conocimiento**: Organizaciones cuya ventaja competitiva se basa en la generación y aplicación de conocimientos, más que en procesos y herramientas fijas.
+
+**Cultura organizacional**: Conjunto de valores, creencias y prácticas compartidas dentro de una empresa que influye en su forma de operar y gestionar proyectos.
+
