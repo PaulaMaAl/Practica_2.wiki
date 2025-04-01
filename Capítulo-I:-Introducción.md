@@ -111,3 +111,5 @@ Si bien ambos modelos promueven la iteración y la mejora incesante, la ingenier
 3. **¿De qué manera la crisis del software moldeó las metodologías ágiles?** 
 
 Detectada en los años 60, la crisis del software reveló que los métodos convencionales de gestión de proyectos fallaban al abordar el desarrollo de software complejo. Este hallazgo estimuló la exploración de tácticas más adaptables, lo que, a la larga, condujo a la aparición de la gestión ágil y marcos como Scrum, que facilitan iteraciones veloces y entregas frecuentes.
+
+## Enlaces de interés
