@@ -30,23 +30,23 @@ Colaboración: Todos los miembros contribuyen según sus capacidades, fomentando
 Los comprometidos intervienen directamente en la construcción o desarrollo del servicio, mientras que los implicados se encargan de partes más específicas, como soporte, marketing…
 
 # Glosario de términos
-Artefactos: Herramientas fundamentales en Scrum que ayudan a los roles durante los eventos.
-Autogestión: Principio en Scrum donde los equipos tienen autoridad para tomar decisiones sin necesidad de un gestor externo.
-Comprometidos: Personas directamente involucradas en la construcción del producto o desarrollo del servicio.
-Gráfico de avance (Burn Down Chart): Indicador visual del trabajo pendiente y la velocidad de completado en un sprint.
-Gráfico de producto (Burn Up Chart): Representación del trabajo completado en relación con el objetivo final del producto.
-Implicados: Partes interesadas en el proyecto, pero que no participan directamente en la construcción del producto, como gerentes o marketing.
-Propietario del Producto (Product Owner): Es el responsable de tomar decisiones sobre las funcionalidades del producto. Gestiona la pila del producto y asegura que el equipo de desarrollo esté alineado con la visión del cliente.
-Historias de Usuario: Descripciones breves de lo que un usuario necesita o desea del producto, escritas desde su perspectiva. Se utilizan para representar las funcionalidades del producto.
-Historia Técnica: Similar a las historias de usuario, pero se refiere a tareas no visibles para el usuario final, como mejoras en la arquitectura o tareas de mantenimiento.
-Scrum Master: Persona encargada de garantizar que el equipo siga el marco de trabajo Scrum, facilitando su implementación y resolviendo impedimentos.
-Solapamiento de fases: En Scrum, las fases del proyecto avanzan de forma simultánea en lugar de ejecutarse secuencialmente, como en el modelo en cascada.
-Unidad de trabajo: Elemento utilizado para gestionar el trabajo dentro de un sprint, incluyendo historias de usuario, historias técnicas y tareas.
-Definition of Ready (DoR): Acuerdo que define cuándo una historia de usuario está lista para ser incluida en un sprint, es decir, cuándo tiene el nivel adecuado de detalles y preparación.
-Definition of Done (DoD): Acuerdo que define los criterios que debe cumplir una tarea o historia de usuario para ser considerada terminada.
-Sprint: Es el evento clave de Scrum, un periodo de tiempo fijo (usualmente no más de 4 semanas) en el que se trabaja para crear un incremento del producto. Cada sprint tiene un objetivo concreto que se busca alcanzar al finalizarlo.
-Incremento: El resultado del trabajo realizado durante un sprint. Es una versión funcional y útil del producto que está lista para ser entregada o puesta en producción.
-Puntos de Historia (Story Points): Unidades relativas utilizadas para estimar la dificultad o esfuerzo necesario para completar una historia de usuario o tarea. Ayuda a planificar y evaluar el avance del trabajo de manera flexible.
-Timeboxing: Técnica de Scrum que implica definir un periodo de tiempo fijo y limitado para realizar una actividad o evento. Ayuda a mantener el enfoque y asegura que las reuniones no se extiendan más de lo necesario.
-Epic: Una historia de usuario de gran tamaño que generalmente se descompone en historias más pequeñas para facilitar su desarrollo en varios sprints.
-Gráfico Kanban: Herramienta visual que se utiliza para gestionar el flujo de trabajo en un sprint, mostrando las tareas en diferentes estados como "Por hacer", "En progreso" y "Hecho".
+* Artefactos: Herramientas fundamentales en Scrum que ayudan a los roles durante los eventos.
+* Autogestión: Principio en Scrum donde los equipos tienen autoridad para tomar decisiones sin necesidad de un gestor externo.
+* Comprometidos: Personas directamente involucradas en la construcción del producto o desarrollo del servicio.
+* Gráfico de avance (Burn Down Chart): Indicador visual del trabajo pendiente y la velocidad de completado en un sprint.
+* Gráfico de producto (Burn Up Chart): Representación del trabajo completado en relación con el objetivo final del producto.
+* Implicados: Partes interesadas en el proyecto, pero que no participan directamente en la construcción del producto, como gerentes o marketing.
+* Propietario del Producto (Product Owner): Es el responsable de tomar decisiones sobre las funcionalidades del producto. Gestiona la pila del producto y asegura que el equipo de desarrollo esté alineado con la visión del cliente.
+* Historias de Usuario: Descripciones breves de lo que un usuario necesita o desea del producto, escritas desde su perspectiva. Se utilizan para representar las funcionalidades del producto.
+* Historia Técnica: Similar a las historias de usuario, pero se refiere a tareas no visibles para el usuario final, como mejoras en la arquitectura o tareas de mantenimiento.
+* Scrum Master: Persona encargada de garantizar que el equipo siga el marco de trabajo Scrum, facilitando su implementación y resolviendo impedimentos.
+* Solapamiento de fases: En Scrum, las fases del proyecto avanzan de forma simultánea en lugar de ejecutarse secuencialmente, como en el modelo en cascada.
+* Unidad de trabajo: Elemento utilizado para gestionar el trabajo dentro de un sprint, incluyendo historias de usuario, historias técnicas y tareas.
+* Definition of Ready (DoR): Acuerdo que define cuándo una historia de usuario está lista para ser incluida en un sprint, es decir, cuándo tiene el nivel adecuado de detalles y preparación.
+* Definition of Done (DoD): Acuerdo que define los criterios que debe cumplir una tarea o historia de usuario para ser considerada terminada.
+* Sprint: Es el evento clave de Scrum, un periodo de tiempo fijo (usualmente no más de 4 semanas) en el que se trabaja para crear un incremento del producto. Cada sprint tiene un objetivo concreto que se busca alcanzar al finalizarlo.
+* Incremento: El resultado del trabajo realizado durante un sprint. Es una versión funcional y útil del producto que está lista para ser entregada o puesta en producción.
+* Puntos de Historia (Story Points): Unidades relativas utilizadas para estimar la dificultad o esfuerzo necesario para completar una historia de usuario o tarea. Ayuda a planificar y evaluar el avance del trabajo de manera flexible.
+* Timeboxing: Técnica de Scrum que implica definir un periodo de tiempo fijo y limitado para realizar una actividad o evento. Ayuda a mantener el enfoque y asegura que las reuniones no se extiendan más de lo necesario.
+* Epic: Una historia de usuario de gran tamaño que generalmente se descompone en historias más pequeñas para facilitar su desarrollo en varios sprints.
+* Gráfico Kanban: Herramienta visual que se utiliza para gestionar el flujo de trabajo en un sprint, mostrando las tareas en diferentes estados como "Por hacer", "En progreso" y "Hecho".
