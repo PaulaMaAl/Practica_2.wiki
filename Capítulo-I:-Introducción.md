@@ -94,3 +94,7 @@ Aquí se han incluido términos de interés o de necesidad para poder entender l
 
 **Cultura organizacional**: Conjunto de valores, creencias y prácticas compartidas dentro de una empresa que influye en su forma de operar y gestionar proyectos.
 
+## Diagrama conceptual
+
+![image](https://github.com/user-attachments/assets/3c6cfd81-66d9-45cc-9690-cb3c016b9e56)
+
