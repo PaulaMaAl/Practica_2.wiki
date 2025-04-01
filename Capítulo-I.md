@@ -1,4 +1,4 @@
-## Resumen del capítulo
+## Resumen de la introducción
 
 **La agilidad**
 
