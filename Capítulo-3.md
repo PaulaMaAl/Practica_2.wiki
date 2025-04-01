@@ -101,72 +101,73 @@ Mejora la calidad del código, fomenta el aprendizaje y reduce los errores.
 
 
 
-# Glosario
+# Glosario de terminos
 
-## Artefacto:
+
+* **Artefacto:**
 Los artefactos en Scrum son herramientas que proporcionan información clave y ayudan al equipo a visualizar el trabajo y el progreso. Funcionan como puentes entre los principios ágiles y la práctica diaria.
 Ejemplos: Pila del producto, Pila del sprint, Incremento.
-## Burn Down Chart (Gráfico de avance):
+* **Burn Down Chart (Gráfico de avance):**
 Un gráfico que muestra la cantidad de trabajo restante en un sprint. El eje vertical representa el trabajo pendiente (puntos de historia o horas), y el eje horizontal representa los días del sprint.
 Ayuda al equipo a monitorear el progreso y a identificar posibles retrasos.
 Ejemplo: Un equipo que está construyendo una aplicación móvil usa un gráfico burn down para ver cuánto trabajo queda en cada sprint.
-## Burn Up Chart (Gráfico de producto):
+* **Burn Up Chart (Gráfico de producto):**
 Un gráfico que muestra la cantidad de trabajo completado a lo largo del tiempo. El eje vertical representa el trabajo completado, y el eje horizontal representa los sprints.
 Ayuda al Product Owner a planificar la evolución del producto y a prever la fecha de finalización.
 Ejemplo: Un equipo de desarrollo de software usa un grafico Burn up para ver la evolución de las funcionalidades completadas a lo largo de los sprint.
-## Desarrolladores:
+* **Desarrolladores:**
 Los miembros del equipo Scrum que crean el Incremento en cada Sprint. Son responsables de planificar su trabajo, de la calidad del incremento y de adaptarse a los cambios.
 Ejemplo: Programadores, diseñadores, testers etc.
-## Entrega de valor:
+* **Entrega de valor:**
 Un principio ágil que enfatiza la entrega temprana y continua de un producto funcional que aporta valor al cliente.
 Ejemplo: En lugar de esperar a tener un producto completo, se entregan pequeñas funcionalidades que el cliente puede usar y valorar.
-## Eventos:
+* **Eventos:**
 Reuniones formales en Scrum que tienen un propósito específico y un tiempo limitado.
 Ayudan a la comunicación, la colaboración y la inspección y adaptación del proceso.
 Ejemplo: Sprint planning, daily scrum, sprint review, sprint retrospective.
-## Incremento:
+* **Incremento:**
 La suma de todos los elementos de la Pila del producto completados durante un Sprint y de los Incrementos de todos los Sprints anteriores.
 Debe ser funcional y estar listo para ser entregado al cliente.
 Ejemplo: Una nueva versión de una aplicación con funcionalidades añadidas y corregidas.
-## Kanban:
+* **Kanban:**
 Un sistema visual para gestionar el flujo de trabajo. Se utiliza un tablero con columnas que representan las diferentes etapas del trabajo.
 Ayuda a visualizar el progreso, a limitar el trabajo en curso y a identificar cuellos de botella.
 Ejemplo: Un tablero con las columnas "Pendiente", "En curso" y "Terminado".
-## #NoEstimates:
+* **#NoEstimates:**
 Una práctica que consiste en no estimar el esfuerzo de las tareas. Se centra en la entrega continua y en la adaptación a los cambios.
 Requiere un equipo de alto rendimiento y un flujo de trabajo bien definido.
 Ejemplo: Un equipo que entrega pequeñas funcionalidades de forma continua sin estimar el tiempo de cada una.
-## Pila del producto (Product Backlog):
+* **Pila del producto (Product Backlog):**
 Una lista ordenada de todo lo que se necesita en el producto. Es la fuente única de requisitos para cualquier cambio que se haga al producto.
 Ejemplo: Una lista de funcionalidades, errores y mejoras para una aplicación web.
-## Pila del sprint (Sprint Backlog):
+* **Pila del sprint (Sprint Backlog):**
 El conjunto de elementos de la Pila del producto seleccionados para el Sprint, más un plan para entregar el Incremento del producto y conseguir el Objetivo del Sprint.
 Ejemplo: Las tareas que el equipo se compromete a realizar durante el Sprint.
-## Propietario del producto (Product Owner):
+* **Propietario del producto (Product Owner):**
 El responsable de maximizar el valor del producto resultante del trabajo del Equipo de Desarrollo.
 Representa la voz del cliente y prioriza la Pila del producto.
 Ejemplo: Una persona que define las funcionalidades de una aplicación y decide qué se hace primero.
-## Reunión de planificación del sprint (Sprint Planning):
+* **Reunión de planificación del sprint (Sprint Planning):**
 El evento en el que el Equipo Scrum planifica el trabajo que se realizará durante el Sprint.
 Se define el Objetivo del Sprint y se selecciona la Pila del sprint.
 Ejemplo: Una reunión donde el equipo decide qué funcionalidades de la aplicación desarrollará en el siguiente Sprint.
-## Retrospectiva del sprint (Sprint Retrospective):
+* **Retrospectiva del sprint (Sprint Retrospective):**
 El evento en el que el Equipo Scrum inspecciona cómo fue el último Sprint con respecto a las personas, las interacciones, los procesos y las herramientas.
 Se identifican mejoras para el siguiente Sprint.
 Ejemplo: Una reunión donde el equipo discute qué funcionó bien y qué se puede mejorar en su forma de trabajar.
-## Revisión del sprint (Sprint Review):
+* **Revisión del sprint (Sprint Review):**
 El evento en el que el Equipo Scrum presenta el Incremento al Product Owner y a los interesados.
 Se obtiene retroalimentación y se adapta la Pila del producto si es necesario.
 Ejemplo: Una demostración de la nueva versión de la aplicación a los usuarios y al Product Owner.
-## Scrum diario (Daily Scrum):
+* **Scrum diario (Daily Scrum):**
 Un evento de 15 minutos para que el Equipo de Desarrollo sincronice actividades y cree un plan para las siguientes 24 horas.
 Ayuda a inspeccionar el progreso hacia el Objetivo del Sprint y a identificar impedimentos.
 Ejemplo: Una reunión rápida donde cada miembro del equipo dice qué hizo ayer, qué hará hoy y si tiene algún impedimento.
-## Scrum Master:
+* **Scrum Master:**
 El responsable de asegurar que se entienda y se lleve a la práctica Scrum.
 Actúa como facilitador y elimina impedimentos para el Equipo de Desarrollo.
 Ejemplo: Una persona que ayuda al equipo a seguir las prácticas de Scrum y a resolver problemas.
-## Sprint:
+* **Sprint:**
 Un periodo de tiempo fijo (timebox) de un mes o menos para crear un Incremento de producto utilizable y potencialmente entregable.
 Ejemplo: Un Sprint de dos semanas para desarrollar una nueva funcionalidad de una aplicación.
 
