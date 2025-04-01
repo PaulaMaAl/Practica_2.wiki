@@ -1,3 +1,4 @@
+##Resumen del capítulo
 **La agilidad**
 
 La gestión ágil surgió como una fuerte réplica a la gestión de proyectos predictiva. Ambas son útiles, cada una en su propio campo. La gestión predictiva prioriza la planificación, el presupuesto y los plazos de entrega. Un proyecto triunfa si se completa a tiempo, sin salirse del presupuesto y cumpliendo con lo planeado. Pero, en sectores donde los cambios son veloces y constantes, esta visión tiene sus peros. Este concepto de éxito es bueno para entornos estables, donde los productos se hacen siguiendo procesos estrictos. 
@@ -41,4 +42,5 @@ También se proporciona un atabla que compara la ingeniería concurrente y la ag
 
 Al embarcarse en Scrum, una buena idea es echarle un ojo a la guía del Scrum Master y apegarse a las directrices del marco común. Piensa en este marco como un borrador, no como una camisa de fuerza. No te obsesiones solo con el proceso y las normas; mejor, apuesta por las habilidades del equipo para conseguir esa agilidad. Los procesos deben ser una ayuda para organizar el trabajo y promover que el equipo sepa gestionarse solo. Una vez que se avanza poco a poco, puedes ir ajustando el marco y las técnicas a lo que necesite el proyecto o el equipo. La primera sección detalla las técnicas de Scrum, y luego veremos cómo dejar atrás esas costumbres que, aunque sirven al principio, no ayudan a seguir adelante a largo plazo.
 
+##Glosario de términos
 
