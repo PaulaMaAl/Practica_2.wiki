@@ -171,8 +171,7 @@ Ejemplo: Una persona que ayuda al equipo a seguir las prácticas de Scrum y a re
 Un periodo de tiempo fijo (timebox) de un mes o menos para crear un Incremento de producto utilizable y potencialmente entregable.
 Ejemplo: Un Sprint de dos semanas para desarrollar una nueva funcionalidad de una aplicación.
 
-
-
-
+# Diagrama conceptual
+![undefined_Mapa_Conceptual_sobre_Scrum (1)](https://github.com/user-attachments/assets/825b690b-47f3-4a6d-8e30-4b32d21c62b3)
 
 
