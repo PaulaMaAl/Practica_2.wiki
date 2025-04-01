@@ -100,3 +100,8 @@ Aquí se han incluido términos de interés o de necesidad para poder entender l
 
 ## Preguntas de compresión
 
+1. ¿Qué hace que la gestión ágil sea ideal para entornos en evolución? Su capacidad para ajustarse a los vaivenes del mercado radica en su enfoque continuo en la entrega de valor y la colaboración cercana con el cliente. A diferencia de la gestión predictiva, que se aferra a planes inflexibles, la agilidad usa ciclos iterativos para perfeccionar el producto sobre la marcha.
+
+2. ¿Dónde reside la principal diferencia entre ingeniería concurrente y gestión ágil? Si bien ambos modelos promueven la iteración y la mejora incesante, la ingeniería concurrente vela por la calidad de los procesos mediante la superposición de etapas de desarrollo. En cambio, la gestión ágil simplifica la burocracia, priorizando el conocimiento práctico, la cultura y las habilidades del equipo.
+
+3. ¿De qué manera la crisis del software moldeó las metodologías ágiles? Detectada en los años 60, la crisis del software reveló que los métodos convencionales de gestión de proyectos fallaban al abordar el desarrollo de software complejo. Este hallazgo estimuló la exploración de tácticas más adaptables, lo que, a la larga, condujo a la aparición de la gestión ágil y marcos como Scrum, que facilitan iteraciones veloces y entregas frecuentes.
