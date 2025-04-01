@@ -1,0 +1,106 @@
+## PARTE II: PRINCIPIOS Y VALORES
+## **Principios y valores scrum**
+
+Scrum no es solo usar ciertas prácticas, sino también adoptar una forma de pensar y trabajar. Los valores y principios son como el "pegamento" que hace que todo funcione bien. Los principios clave son: valor al cliente, entregar cosas útiles pronto; mejora, siempre buscar cómo hacer las cosas mejor; dividir el trabajo, hacer partes pequeñas del proyecto; ritmo constante, trabajar sin agotarse; calidad, hacer las cosas bien desde el principio; comunicación, compartir información claramente; equipos coordinados, trabajar juntos si hay varios equipos; y personas importantes, valorar las ideas y habilidades del equipo. Los valores esenciales son: comunicación honesta; valorar el talento de todos; comunicación clara; confianza en los demás; trabajo en equipo, sin jefes; y todos con el mismo objetivo.
+
+* **Principios:**
+
+Los principios ágiles buscan que el trabajo se realice de una forma más flexible y adaptativa. Para ello, se prioriza la **entrega de valor** al cliente de forma temprana y continua, involucrándolo en el proceso. Se fomenta la **mejora continua**, reflexionando sobre los métodos de trabajo para adaptarlos y mejorar la calidad. El producto se construye en **desarrollos iterativos e incrementales**, partiendo de un "mínimo viable" y añadiendo funcionalidades progresivamente. Se busca un **ritmo de trabajo sostenible** que evite la sobrecarga y los retrasos. La **atención continua** a la excelencia garantiza la calidad del producto. La **operativa visible** facilita la colaboración al compartir información de forma clara. **La cadencia y sincronización global** coordina los equipos que trabajan en productos relacionados. Por último, se valora a las **personas sobre los procesos**, reconociendo la importancia de la inteligencia colectiva del equipo.
+
+* **Valores**
+
+Los valores de Scrum son la base de la cultura de una empresa ágil. A diferencia de las organizaciones tradicionales, que se centran en procesos rígidos, Scrum valora la inteligencia colectiva y la innovación. Para que los principios ágiles funcionen, es esencial cultivar valores como la asertividad (comunicación clara y honesta), la valoración del talento (reconocer las habilidades de cada persona), la claridad (comunicación sencilla), la confianza (seguridad en los demás), una estructura no jerarquizada (colaboración en lugar de jerarquía) y un propósito común (objetivo compartido). Además, el apoyo de la dirección es crucial para fomentar esta cultura y proporcionar los recursos necesarios
+
+* **Las personas y sus roles**
+
+En Scrum, las personas son fundamentales. Los artefactos y eventos son útiles, pero sin personas comprometidas y talentosas, no funcionan. Se necesita un equipo con habilidades y responsabilidad para aplicar Scrum con éxito.
+
+1. El **propietario del producto** es clave para entregar valor al cliente. Prioriza los requisitos y comunica la visión del producto al equipo.
+
+2. Los **desarrolladores** crean incrementos en cada iteración y buscan mejorar continuamente. Su talento e inteligencia colectiva son esenciales.
+
+3. El **Scrum master** asegura que el marco Scrum funcione, facilitando las reuniones y resolviendo problemas. En equipos experimentados, estas responsabilidades pueden ser compartidas.
+
+* **Artefactos**
+
+Los artefactos de Scrum son herramientas que ayudan al equipo a trabajar de forma ágil. **La pila del producto** es una lista dinámica de requisitos que permite adaptarse a los cambios y priorizar las funcionalidades más valiosas. **La pila del sprint** define el trabajo que se realizará durante un sprint, marcando el ritmo de avance y facilitando la comunicación interna. El **incremento** es una versión funcional del producto que se entrega al final de cada sprint, permitiendo obtener retroalimentación temprana y asegurar que se está generando valor. En conjunto, estos artefactos fomentan la transparencia, la colaboración y la entrega continua de valor.
+
+* **Eventos**
+
+Los eventos de Scrum son reuniones clave que ayudan al equipo a trabajar de forma ágil. El **Sprint** es la iteración principal, un periodo de tiempo fijo en el que se construye un incremento. Permite la mejora continua, el desarrollo iterativo e incremental, un ritmo de trabajo sostenible, la visibilidad y la sincronización. La **reunión de planificación del sprint** es donde el equipo y el propietario del producto colaboran para definir el trabajo del sprint. El **Scrum diario** es una reunión corta para que el equipo comparta el estado del trabajo y resuelva impedimentos. La **revisión del sprint** es donde se presenta el incremento al propietario del producto y se obtiene retroalimentación. **La retrospectiva del sprint** es donde el equipo reflexiona sobre el proceso y busca formas de mejorar. En conjunto, estos eventos fomentan la comunicación, la colaboración y la mejora continua.
+
+* **Prácticas para flexibilizar scrum**
+
+Scrum es un marco de trabajo ágil muy útil, pero no es una talla única. La comunidad ágil ha desarrollado diversas prácticas que permiten adaptarlo a las necesidades específicas de cada equipo y proyecto. Estas prácticas se pueden agrupar en tres grandes áreas:
+
+1.  Control de avance:
+
+***
+- **Gráfico Burn Down:**
+Es una herramienta visual que muestra el trabajo pendiente en un sprint. El eje Y representa la cantidad de trabajo restante (en puntos de historia o horas), y el eje X representa los días del sprint.
+El equipo actualiza el gráfico diariamente, lo que permite detectar rápidamente si el sprint se está retrasando o adelantando.
+Es útil para mantener al equipo enfocado y para identificar posibles impedimentos.
+
+***
+- **Gráfico Burn Up:**
+A diferencia del Burn Down, el Burn Up muestra la cantidad de trabajo completado a lo largo del tiempo.
+Es una herramienta de planificación utilizada por el Product Owner para prever la evolución del producto en función de la velocidad del equipo.
+Ayuda a visualizar el progreso del proyecto y a realizar ajustes en la planificación.
+
+***
+- **Kanban:**
+Es un sistema visual que gestiona el flujo de trabajo. Se utiliza un tablero con columnas que representan las diferentes etapas del trabajo (por ejemplo, "Pendiente", "En curso", "Terminado").
+Las tareas se representan con tarjetas que se mueven a través del tablero a medida que avanzan.
+Kanban ayuda a visualizar el flujo de trabajo, a limitar el trabajo en progreso (WIP) y a identificar cuellos de botella.
+
+2. Estimación:
+
+***
+
+* **Estimación de Póquer:**
+
+Es una técnica de estimación colaborativa en la que los miembros del equipo utilizan cartas con números de la secuencia de Fibonacci para estimar el esfuerzo de las tareas.
+Fomenta la discusión y el consenso, y ayuda a reducir el sesgo individual.
+
+***
+
+* **Estimación en la pared:**
+
+Es una técnica visual en la que las historias de usuario se colocan en una pared, ordenadas por tamaño y prioridad.
+Ayuda al equipo a visualizar el alcance del trabajo y a priorizar las tareas.
+
+***
+
+* **Estimación sin puntos de historia:**
+
+Se utilizan tallas de camiseta (XS, S, M, L, XL) o la estimación "Ricitos de Oro" (demasiado grande, demasiado pequeño, tamaño adecuado) para simplificar la estimación.
+Evita las discusiones sobre puntos de historia y se centra en el tamaño relativo de las tareas.
+
+***
+
+* **#NoEstimates:**
+
+En equipos de alto rendimiento, se puede optar por no estimar el esfuerzo y centrarse en la entrega continua.
+Requiere una alta confianza en el equipo y una buena comprensión del flujo de trabajo.
+
+
+3. Métodos de trabajo:
+
+- **Diagramas para retrospectivas:**
+
+Se utilizan diagramas como la espina de pez (para identificar causas raíz) o el árbol (para generar ideas) durante las retrospectivas.
+Ayudan al equipo a reflexionar sobre el proceso y a identificar áreas de mejora.
+- **Técnicas a prueba de errores:**
+
+Se aplican técnicas como TDD (desarrollo guiado por pruebas) o poka-yoke (prevención de errores) para garantizar la calidad del producto.
+Reducen la probabilidad de errores y mejoran la eficiencia.
+- **Trabajo en pareja:**
+
+Dos personas trabajan juntas en la misma tarea, compartiendo conocimientos y responsabilidades.
+Mejora la calidad del código, fomenta el aprendizaje y reduce los errores.
+
+
+
+
+
+
