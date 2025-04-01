@@ -50,3 +50,8 @@ Los comprometidos intervienen directamente en la construcción o desarrollo del 
 * Timeboxing: Técnica de Scrum que implica definir un periodo de tiempo fijo y limitado para realizar una actividad o evento. Ayuda a mantener el enfoque y asegura que las reuniones no se extiendan más de lo necesario.
 * Epic: Una historia de usuario de gran tamaño que generalmente se descompone en historias más pequeñas para facilitar su desarrollo en varios sprints.
 * Gráfico Kanban: Herramienta visual que se utiliza para gestionar el flujo de trabajo en un sprint, mostrando las tareas en diferentes estados como "Por hacer", "En progreso" y "Hecho".
+
+# Diagrama conceptual
+
+![undefined_Scrum_Framework_Overview](https://github.com/user-attachments/assets/86b825d3-49bd-468d-85a9-16f57df5e971)
+
