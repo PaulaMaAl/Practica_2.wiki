@@ -19,11 +19,11 @@ Tareas: actividades específicas necesarias para completar una historia.
 -	Scrum diario: Breve reunión de 15 minutos donde el equipo revisa el progreso y ajusta el plan para las siguientes 24 horas.
 -	Revisión del sprint: Se lleva a cabo al final del sprint para mostrar el incremento del producto a los interesados y recopilar feedback. No es solo una demostración técnica, sino una oportunidad para mejorar la visión del producto.
 -	Retrospectiva del Sprint: Se analizan mejoras en la forma de trabajar.
-### Sus principales tareas para la evolución del proyecto son:
+# Sus principales tareas para la evolución del proyecto son:
 Revisión de iteraciones: Al final de cada sprint, se evalúa el resultado con todos los involucrados para detectar mejoras o errores.
 Desarrollo incremental: Se entrega una parte funcional del producto en cada iteración, sin trabajar con abstracciones.
  Solapamiento de fases: Diseño y construcción avanzan simultáneamente, en lugar de seguir un esquema secuencial.
 Autogestión: El equipo toma decisiones sin un gestor externo, lo que agiliza el proceso y la respuesta ante imprevistos.
 Colaboración: Todos los miembros contribuyen según sus capacidades, fomentando la sinergia sin una estructura jerárquica rígida.
-### ## # _**Comprometidos e implicadores**_
+# Comprometidos e implicadores
 Los comprometidos intervienen directamente en la construcción o desarrollo del servicio, mientras que los implicados se encargan de partes más específicas, como soporte, marketing…
