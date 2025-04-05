@@ -174,4 +174,26 @@ Ejemplo: Un Sprint de dos semanas para desarrollar una nueva funcionalidad de un
 # Diagrama conceptual
 ![undefined_Mapa_Conceptual_sobre_Scrum (1)](https://github.com/user-attachments/assets/825b690b-47f3-4a6d-8e30-4b32d21c62b3)
 
+# Preguntas de comprensión 
+
+1. **¿Qué roles desempeñan el propietario del producto, los desarrolladores y el Scrum master en un equipo Scrum?**
+
+En un equipo Scrum, cada miembro desempeña un papel crucial para el éxito del proyecto. El Propietario del Producto es el visionario, el que define qué se va a construir y por qué. Es el enlace entre el equipo y los interesados, asegurándose de que el producto entregue el máximo valor posible. Los Desarrolladores son los constructores, los que hacen realidad la visión del Propietario del Producto. Son un equipo autoorganizado y multifuncional, responsable de crear incrementos de producto funcionales en cada sprint. El Scrum Master es el facilitador, el que se asegura de que el equipo siga los principios y prácticas de Scrum. Actúa como un líder servidor, eliminando impedimentos y ayudando al equipo a mejorar continuamente.
+
+2. **¿Cómo ayudan los artefactos de Scrum, como la pila del producto, la pila del sprint y el incremento, en la gestión de un proyecto ágil?**
+
+Los artefactos de Scrum son herramientas esenciales para la gestión ágil de proyectos. La pila del producto actúa como una lista dinámica de requisitos, permitiendo adaptarse a los cambios y priorizar las funcionalidades más valiosas. La pila del sprint define el trabajo específico que se realizará durante un sprint, estableciendo un ritmo de avance claro y facilitando la comunicación interna del equipo. Finalmente, el incremento representa una versión funcional del producto que se entrega al final de cada sprint, permitiendo obtener retroalimentación temprana y asegurar que el proyecto está generando valor de manera continua. En conjunto, estos artefactos fomentan la transparencia, la colaboración y la entrega continua de valor, elementos fundamentales en la gestión ágil de proyectos.
+
+3. **¿Qué prácticas se pueden utilizar para flexibilizar Scrum y adaptarlo a las necesidades específicas de un equipo o proyecto?**
+
+Scrum es un marco de trabajo ágil flexible que se adapta a las necesidades de cada equipo y proyecto. Para ello, se utilizan diversas prácticas agrupadas en tres áreas: control de avance (Gráfico Burn Down, Gráfico Burn Up, Kanban), estimación (Estimación de Póquer, Estimación en la pared, Estimación sin puntos de historia, #NoEstimates) y métodos de trabajo (Diagramas para retrospectivas, Técnicas a prueba de errores, Trabajo en pareja). Estas prácticas permiten mejorar la eficiencia y la efectividad del equipo.
+
+4. **Cuál es la diferencia entre el Gráfico Burn Down y el Gráfico Burn Up, y en qué situaciones se utiliza cada uno?**
+
+El Gráfico Burn Down muestra el trabajo pendiente en un sprint, con el eje vertical representando el trabajo restante y el eje horizontal los días del sprint, siendo útil para el seguimiento diario del equipo y la identificación de impedimentos. Por otro lado, el Gráfico Burn Up muestra el trabajo completado a lo largo del tiempo, con el eje vertical representando el trabajo completado y el eje horizontal los sprints, siendo utilizado por el Product Owner para prever la evolución del producto y realizar ajustes en la planificación a largo plazo. En resumen, el Burn Down se enfoca en el seguimiento diario del sprint, mientras que el Burn Up se enfoca en la planificación a largo plazo del producto.
+
+
+# Enlaces de interés
+
+
 
