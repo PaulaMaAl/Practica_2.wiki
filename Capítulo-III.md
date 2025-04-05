@@ -195,5 +195,5 @@ El Gráfico Burn Down muestra el trabajo pendiente en un sprint, con el eje vert
 
 # Enlaces de interés
 
-
+https://scrumlevel.com
 
