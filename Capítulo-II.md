@@ -74,5 +74,7 @@ Los implicados no forman parte activa del desarrollo, pero aportan valor en áre
 # Enlaces de interés 
 
 Video de youtube (en inglés) explicando resumidamente el concepto de "Scrum"--> https://www.youtube.com/watch?v=9TycLR0TqFA
+
 Scrum Fundamentals Certified – SCRUMStudy (curso + certificación gratis)--> https://www.scrumstudy.com/certification/scrum-fundamentals-certified
+
 Blog oficial de Scrum.org--> https://www.scrum.org/resources/blog
