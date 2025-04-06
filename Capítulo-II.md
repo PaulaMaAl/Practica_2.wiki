@@ -55,3 +55,18 @@ Los comprometidos intervienen directamente en la construcción o desarrollo del 
 
 ![undefined_Scrum_Framework_Overview](https://github.com/user-attachments/assets/86b825d3-49bd-468d-85a9-16f57df5e971)
 
+# Preguntas de compresión
+1-¿Qué es Scrum y cuál es su propósito principal?
+Scrum es un marco de trabajo ágil utilizado principalmente para el desarrollo de productos complejos. Su propósito es organizar y gestionar el trabajo en iteraciones cortas y estructuradas, llamadas sprints, con el objetivo de entregar incrementos funcionales del producto de forma continua, permitiendo ajustes constantes según las necesidades del cliente o del proyecto.
+
+2-¿Qué es un sprint y cuál es su duración máxima?
+Un sprint es una iteración con duración fija que puede durar hasta 4 semanas, aunque lo más común es de 1 a 3. Es el corazón de Scrum y en él se desarrolla un incremento del producto. Cada sprint incluye todas las reuniones necesarias para planificar, ejecutar y revisar el trabajo.
+
+3-¿Qué es la pila del sprint y cómo se relaciona con las tareas?
+La pila del sprint es una selección de elementos de la pila del producto que el equipo se compromete a completar durante un sprint. Estos elementos se dividen en tareas más pequeñas y específicas que permiten una mejor planificación y ejecución del trabajo.
+
+4-¿Qué características debe tener el equipo de desarrolladores?
+El equipo de desarrolladores está compuesto por un grupo multifuncional de entre 3 y 9 personas, responsables de construir el incremento del sprint. Deben ser capaces de autogestionarse, colaborar estrechamente y asumir colectivamente la responsabilidad del éxito del trabajo entregado. No hay jerarquías rígidas dentro del equipo.
+
+5-¿Qué papel desempeñan los implicados en un proyecto?
+Los implicados no forman parte activa del desarrollo, pero aportan valor en áreas específicas del proyecto, como soporte técnico, marketing, ventas, atención al cliente, entre otros.
