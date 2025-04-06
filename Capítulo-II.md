@@ -70,3 +70,9 @@ El equipo de desarrolladores está compuesto por un grupo multifuncional de entr
 
 5-¿Qué papel desempeñan los implicados en un proyecto?
 Los implicados no forman parte activa del desarrollo, pero aportan valor en áreas específicas del proyecto, como soporte técnico, marketing, ventas, atención al cliente, entre otros.
+
+# Enlaces de interés 
+
+Video de youtube (en inglés) explicando resumidamente el concepto de "Scrum"--> https://www.youtube.com/watch?v=9TycLR0TqFA
+Scrum Fundamentals Certified – SCRUMStudy (curso + certificación gratis)--> https://www.scrumstudy.com/certification/scrum-fundamentals-certified
+Blog oficial de Scrum.org--> https://www.scrum.org/resources/blog
