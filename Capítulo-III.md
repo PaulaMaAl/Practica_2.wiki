@@ -195,5 +195,20 @@ El Gráfico Burn Down muestra el trabajo pendiente en un sprint, con el eje vert
 
 # Enlaces de interés
 
+***
+
 https://scrumlevel.com
 
+***
+
+https://www.scrum.org/resources/blog/5-scrum-values-take-center-stage
+
+
+***
+
+https://www.bing.com/videos/riverview/relatedvideo?q=Scrum+para+principiantes&mid=3CCD15F28C652839B7633CCD15F28C652839B763&FORM=VIRE
+
+
+***
+
+https://www.youtube.com/watch?v=eIoyIoKa7IE
