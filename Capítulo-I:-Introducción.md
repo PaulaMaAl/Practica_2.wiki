@@ -113,3 +113,7 @@ Si bien ambos modelos promueven la iteración y la mejora incesante, la ingenier
 Detectada en los años 60, la crisis del software reveló que los métodos convencionales de gestión de proyectos fallaban al abordar el desarrollo de software complejo. Este hallazgo estimuló la exploración de tácticas más adaptables, lo que, a la larga, condujo a la aparición de la gestión ágil y marcos como Scrum, que facilitan iteraciones veloces y entregas frecuentes.
 
 ## Enlaces de interés
+https://www.youtube.com/watch?v=BoBDosdCsps
+https://www.youtube.com/watch?v=57pcynW3pQo
+https://www.youtube.com/watch?v=sO0We5Kf9DM
+https://www.youtube.com/watch?v=f8TrO0TWIL8
