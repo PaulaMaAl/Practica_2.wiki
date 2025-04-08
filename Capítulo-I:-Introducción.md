@@ -114,6 +114,12 @@ Detectada en los años 60, la crisis del software reveló que los métodos conve
 
 ## Enlaces de interés
 https://www.youtube.com/watch?v=BoBDosdCsps
+
+
 https://www.youtube.com/watch?v=57pcynW3pQo
+
+
 https://www.youtube.com/watch?v=sO0We5Kf9DM
+
+
 https://www.youtube.com/watch?v=f8TrO0TWIL8
